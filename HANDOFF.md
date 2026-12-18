@@ -1,4 +1,4 @@
-# ULS-Brain session handoff
+# ULS-Mind session handoff
 
 Read this first in every new session. Update it at the end of each session.
 
@@ -16,4 +16,4 @@ _TBD_
 _none yet_
 
 ## Open items / next steps
-- Define the ULS-Brain goal and run the plan phase.
+- Define the ULS-Mind goal and run the plan phase.

@@ -1,0 +1,12 @@
+{
+  "codebase_root": "C:/path/to/your/USPM/repo",
+  "modules": {
+    "ULSD": "path/to/ULSD",
+    "ULFX": "path/to/ULFX",
+    "DAPM": "path/to/DAPM",
+    "DIUS": "path/to/DIUS"
+  },
+  "gemini_command": ["gemini"],
+  "prompt_via": "stdin",
+  "timeout_seconds": 600
+}
